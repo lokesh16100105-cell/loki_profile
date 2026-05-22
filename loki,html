@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Developer Portfolio</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, Helvetica, sans-serif;
+        }
+
+        body{
+            background:linear-gradient(135deg,#0f172a,#1e293b,#111827);
+            color:white;
+            padding:40px;
+        }
+
+        .container{
+            max-width:1000px;
+            margin:auto;
+            background:rgba(255,255,255,0.05);
+            border-radius:20px;
+            padding:40px;
+            backdrop-filter:blur(10px);
+            box-shadow:0 0 20px rgba(0,0,0,0.5);
+        }
+
+        .header{
+            text-align:center;
+            margin-bottom:40px;
+        }
+
+        .header h1{
+            font-size:45px;
+            color:#38bdf8;
+        }
+
+        .header p{
+            margin-top:10px;
+            color:#cbd5e1;
+            font-size:18px;
+        }
+
+        .profile{
+            display:flex;
+            justify-content:space-between;
+            flex-wrap:wrap;
+            margin-bottom:30px;
+        }
+
+        .card{
+            background:#1e293b;
+            padding:20px;
+            border-radius:15px;
+            margin:10px;
+            flex:1;
+            min-width:250px;
+            transition:0.3s;
+        }
+
+        .card:hover{
+            transform:translateY(-5px);
+            background:#334155;
+        }
+
+        h2{
+            color:#38bdf8;
+            margin-bottom:15px;
+        }
+
+        ul{
+            list-style:none;
+        }
+
+        ul li{
+            margin:10px 0;
+            padding:10px;
+            background:#0f172a;
+            border-radius:10px;
+        }
+
+        .footer{
+            text-align:center;
+            margin-top:40px;
+            font-size:20px;
+            color:#94a3b8;
+        }
+
+        .badge{
+            display:inline-block;
+            background:#2563eb;
+            padding:8px 15px;
+            border-radius:20px;
+            margin:5px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="header">
+            <h1>🚀 AI Developer Portfolio</h1>
+            <p>Code • Create • Innovate • Repeat</p>
+        </div>
+
+        <div class="profile">
+
+            <div class="card">
+                <h2>👨‍💻 Profile</h2>
+                <p><strong>Name:</strong> Lokesh</p>
+                <p><strong>Role:</strong> AI Engineer & Competitive Programmer</p>
+                <p><strong>Location:</strong> Tamil Nadu, India</p>
+            </div>
+
+            <div class="card">
+                <h2>🏆 Achievements</h2>
+                <ul>
+                    <li>Solved 1000+ Coding Problems</li>
+                    <li>5⭐ in C++ Programming</li>
+                    <li>Built Multiple AI Projects</li>
+                    <li>Open Source Contributor</li>
+                </ul>
+            </div>
+
+        </div>
+
+        <div class="profile">
+
+            <div class="card">
+                <h2>💻 Skills</h2>
+
+                <span class="badge">C++</span>
+                <span class="badge">Python</span>
+                <span class="badge">Java</span>
+                <span class="badge">Machine Learning</span>
+                <span class="badge">Deep Learning</span>
+                <span class="badge">DSA</span>
+            </div>
+
+            <div class="card">
+                <h2>📌 Projects</h2>
+
+                <ul>
+                    <li>AI Chatbot using NLP</li>
+                    <li>Face Recognition Attendance System</li>
+                    <li>Competitive Programming Tracker</li>
+                    <li>Smart Portfolio Generator</li>
+                </ul>
+            </div>
+
+        </div>
+
+        <div class="profile">
+
+            <div class="card">
+                <h2>🤖 AI Models Used</h2>
+
+                <ul>
+                    <li>GPT-4 → NLP & Reasoning</li>
+                    <li>Gemini → AI Assistant</li>
+                    <li>Llama 3 → Open Source LLM</li>
+                    <li>Claude → Coding & Analysis</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h2>🎯 Passions</h2>
+
+                <ul>
+                    <li>🏏 Cricket Enthusiast</li>
+                    <li>♟️ Chess Strategist</li>
+                    <li>💻 Competitive Programmer</li>
+                    <li>🤖 AI & ML Explorer</li>
+                </ul>
+            </div>
+
+        </div>
+
+        <div class="card">
+            <h2>🌐 Favorite Platforms</h2>
+
+            <ul>
+                <li>LeetCode</li>
+                <li>Codeforces</li>
+                <li>GitHub</li>
+                <li>HackerRank</li>
+                <li>GeeksforGeeks</li>
+            </ul>
+        </div>
+
+        <div class="footer">
+            🚀 Keep Coding & Keep Winning 🚀
+        </div>
+
+    </div>
+
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+</body>
+</html>
